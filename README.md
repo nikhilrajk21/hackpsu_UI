@@ -1,79 +1,33 @@
-# Class Royale - Login Page Demo
+# Class Royale: Login UI
 
-A gamified schooling experience app login page built with React, Tailwind CSS, and modern web technologies.
+A React login interface for a team-built class-attendance prototype. This repository shows the frontend entry flow; it is not the complete attendance product.
 
-## Features
+## My contribution
 
-- 🎨 **Modern Design**: Dark theme with royal gold accents and smooth animations
-- 📱 **Mobile-First**: Responsive design that works perfectly on all devices
-- 🔐 **Mock Authentication**: Simulated Canvas OAuth2 and email validation
-- 📁 **File Upload**: Mock .ics schedule file upload functionality
-- 💾 **Persistence**: Demo data stored in localStorage
-- ⚡ **Smooth UX**: Dopamine-friendly interactions with subtle animations
+I built the login page and its styling. Other team members worked on the schedule and import features.
 
-## Quick Start
+## Concepts and skills shown
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
+- Building a component-based interface with React
+- Styling a multi-step login experience with Tailwind CSS
+- Handling user input and demo state in a frontend flow
+- Distinguishing simulated authentication from a real identity provider
 
-2. **Start Development Server**
-   ```bash
-   npm run dev
-   ```
+## Stack
 
-3. **Open in Browser**
-   Navigate to `http://localhost:3000`
+React · React Router · Tailwind CSS · Vite
 
-## Demo Flow
+## Run locally
 
-1. **Enter Email**: Use any `.edu` email address (e.g., `student@university.edu`)
-2. **Authorize Canvas**: Click to simulate Canvas OAuth2 authorization
-3. **Upload Schedule**: Upload any `.ics` file to simulate schedule import
-4. **Enter the Royale**: Complete the flow to access the dashboard
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── LoginPage.jsx      # Main login page component
-│   ├── CanvasModal.jsx    # Canvas OAuth simulation modal
-│   └── Dashboard.jsx      # Placeholder dashboard
-├── App.jsx                # Main app component with routing
-├── main.jsx              # React app entry point
-└── index.css             # Global styles and Tailwind imports
+```bash
+npm install
+npm run dev
 ```
 
-## Technologies Used
+Open the local address printed by Vite (usually `http://localhost:5173`).
 
-- **React 18** - Modern React with hooks
-- **Tailwind CSS** - Utility-first CSS framework
-- **React Router** - Client-side routing
-- **Vite** - Fast build tool and dev server
-- **Custom Animations** - Smooth transitions and micro-interactions
+## Status and limits
 
-## Design System
+This is a frontend team demo. Login, Canvas authorization, and schedule upload are simulated; there is no live Canvas OAuth flow or production authentication service. Demo data is stored in the browser.
 
-- **Colors**: Dark background (#0e0e10), royal gold accents, vibrant green highlights
-- **Typography**: Cinzel font for royal branding, clean sans-serif for body text
-- **Animations**: Fade-in effects, button glows, floating particles
-- **Layout**: Mobile-first card design with backdrop blur effects
-
-## Future Integrations
-
-This demo is designed to easily integrate with:
-- **Firebase Authentication** - Replace mock auth with real Firebase
-- **Canvas API** - Real OAuth2 integration with Canvas LMS
-- **File Processing** - Actual .ics file parsing and schedule import
-- **Backend Services** - Connect to your preferred backend solution
-
-## Development Notes
-
-- All authentication is mocked for demo purposes
-- Data persists in localStorage for session continuity
-- Responsive design works on desktop and mobile
-- Clean, modular code ready for production integration
-
-
+No license file is included.
